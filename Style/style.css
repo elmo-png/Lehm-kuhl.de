@@ -934,6 +934,7 @@
 .page-arbeiten-schreiben .link-underline { border-color: var(--accent-blue); }
 .page-arbeiten-schreiben .work-card + .work-card { margin-top: 40px; }
 .page-arbeiten-schreiben .video-banner-caption { margin-bottom: 46px; }
+.page-arbeiten-schreiben .video-banner-caption--esa { margin-bottom: 54px; }
 .page-arbeiten-schreiben .video-banner-caption h3 { margin-bottom: 8px; }
 .page-arbeiten-schreiben .author-profile {
   margin-top: 24px;
@@ -1026,10 +1027,15 @@
 }
 
 .page-arbeiten-special .lot-read-row .link-underline {
-  border-color: var(--accent-yellow);
+  border-bottom: 0;
+  padding-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-yellow);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.12em;
 }
 .page-arbeiten-special .lot-read-row .link-underline:hover {
-  border-color: var(--accent-blue);
+  text-decoration-color: var(--accent-blue);
 }
 
 /* ── Special Interest: Abstände ── */
@@ -1119,6 +1125,7 @@
 
   .page-arbeiten-schreiben .work-card + .work-card { margin-top: 32px; }
   .page-arbeiten-schreiben .video-banner-caption { margin-bottom: 36px; }
+  .page-arbeiten-schreiben .video-banner-caption--esa { margin-bottom: 44px; }
   .page-arbeiten-schreiben .author-profile {
     margin-top: 18px;
     margin-bottom: 32px;
