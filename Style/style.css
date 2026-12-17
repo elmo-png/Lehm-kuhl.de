@@ -928,6 +928,14 @@
 .page-arbeiten .work-card { padding: 14px 0; }
 .page-arbeiten .link-underline { color: #fff; border-color: var(--accent-green); }
 .page-arbeiten .link-underline:hover { border-color: var(--accent-yellow); }
+.swr-player-link,
+.swr-player-link img {
+  display: block;
+  width: 100%;
+}
+.swr-player-link img {
+  height: auto;
+}
 
 /* ===== Arbeiten > Schreiben ===== */
 .page-arbeiten-schreiben .works h1 { color: #fff; }
