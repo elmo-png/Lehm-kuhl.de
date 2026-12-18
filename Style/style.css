@@ -933,8 +933,17 @@
   display: block;
   width: 100%;
 }
+.swr-player-link {
+  overflow: hidden;
+}
 .swr-player-link img {
   height: auto;
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+.swr-player-link:hover img,
+.swr-player-link:focus-visible img {
+  transform: scale(1.02);
+  filter: brightness(0.88);
 }
 
 /* ===== Arbeiten > Schreiben ===== */
@@ -945,6 +954,31 @@
 .page-arbeiten-schreiben .video-banner-caption { margin-bottom: 46px; }
 .page-arbeiten-schreiben .video-banner-caption--esa { margin-bottom: 54px; }
 .page-arbeiten-schreiben .video-banner-caption h3 { margin-bottom: 8px; }
+.page-arbeiten-schreiben .more-articles > summary {
+  position: relative;
+  display: inline-block;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+  list-style: none;
+  cursor: pointer;
+}
+.page-arbeiten-schreiben .more-articles > summary::-webkit-details-marker { display: none; }
+.page-arbeiten-schreiben .more-articles > summary::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background: var(--accent-yellow);
+}
+.page-arbeiten-schreiben .more-articles > summary:focus-visible {
+  outline: 2px solid var(--accent-yellow);
+  outline-offset: 4px;
+}
+.page-arbeiten-schreiben .more-articles[open] > summary { margin-bottom: 24px; }
 .page-arbeiten-schreiben .author-profile {
   margin-top: 24px;
   margin-bottom: 40px;
@@ -957,6 +991,10 @@
 .page-arbeiten-ki .link-underline { border-color: var(--accent-yellow); }
 .page-arbeiten-ki .link-underline:hover { color: var(--link-hover); }
 .page-arbeiten-ki .schmidt-credit { color: var(--accent-blue); }
+.page-arbeiten-ki .podcast-embed { margin-top: 24px; }
+.page-arbeiten-ki .podcast-embed + .work-section { margin-top: clamp(56px, 9vw, 108px); }
+.page-arbeiten-ki .swr-player-link + .work-card { margin-top: 24px; }
+.page-arbeiten-ki #inhalte .work-card h3 { margin-bottom: 16px; }
 
 /* Optional: kleine Badge-Farbe für KI-Themen */
 .page-arbeiten-ki .badge { background: var(--accent-yellow); color: #111; }
@@ -1187,6 +1225,7 @@
 @media (max-width: 900px){
   .page-arbeiten .work-card { grid-template-columns: 1fr; }
   .page-arbeiten .work-section + .work-section { margin-top: clamp(40px, 7vw, 72px); }
+  .page-arbeiten-ki .podcast-embed + .work-section { margin-top: clamp(40px, 7vw, 72px); }
   .lot-read-row { grid-template-columns: 1fr; }
   .page-arbeiten-foto .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
